@@ -1,0 +1,36 @@
+# Model outputs and predictions (too large for git)
+out/
+out_final/
+out_roberta/
+out_robust/
+out_v2/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Large data files (optional - uncomment if needed)
+# data/
